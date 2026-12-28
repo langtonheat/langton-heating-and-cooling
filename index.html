@@ -102,7 +102,7 @@
     var walls=val('pc-walls'), floor=val('pc-floor'), brand=val('pc-brand');
     var low=base[rooms][0], high=base[rooms][1];
     var internal = walls==='none' ? rooms : (walls==='some' ? Math.ceil(rooms/2) : 0);
-    low += internal*450; high += internal*800; // internal wall run + condensate pump into loft
+    low += internal*300; high += internal*600; // internal wall run + condensate pump into loft
     var upperAccess = property==='Flat' || floor!=='Ground floor';
     if(upperAccess){low+=200; high+=400;}
     var width=high-low;
